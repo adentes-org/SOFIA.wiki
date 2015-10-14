@@ -1,0 +1,6 @@
+* Ne pas confondre la notion de dispositif (dispositif de secours, ensemble organisé des secours sur un lieu et une fenêtre temporelle donnés) et de poste de secours (point physique d’accueil de victimes).  La base contiendra un nombre important de dispositifs, pouvant chacun contenir un ou plusieurs postes de secours.
+* Les notions d’administration (configuration des postes de secours, suppression de lignes de données, visualisation des statistiques à l’échelon du dispositif, …) sont réservées à un mode d’exploitation particulier, protégé.
+* Capacité à insérer des données manuellement à postériori (ajout d’une fiche qui n’a pas été traitée immédiatement par exemple)
+* Les flux réseau entre les postes de secours et le serveur ne sont pas sûrs (Réseaux cellulaires, ligne internet non dédiée,…). Les postes de secours doivent pouvoir continuer à opérer en mode déconnecté. Les données générées à ce moment-là seront transmises au serveur dès que possible.
+* Un utilisateur depuis un poste de secours peut modifier les lignes qui sont affectées à son poste, et uniquement pendant le temps de présence de la victime dans son poste. (notion de clôture de fiche)
+* Une intervention sur une victime unique = une fiche.
