@@ -4,7 +4,9 @@
 * A la prise en charge
 * A la sortie du circuit
 * A chaque transfert de victime en inter-poste
+
 ## Traçabilité des modes de mouvement :
+
 ### Admission :
 * Spontané
 * Brancardé
