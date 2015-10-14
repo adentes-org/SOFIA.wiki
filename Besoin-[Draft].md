@@ -13,7 +13,9 @@
 * VPSP
 * Avec témoin
 * Avec sécurité
+
 ### Sortie :
+
 * Laissé sur place
 * Simple
 * Surveillance et sortie simple
@@ -23,17 +25,19 @@
 * Evacuation par autres moyens
 * Décharge de responsabilité
 
-Traçabilité des prises en charges :
+### Traçabilité des prises en charges :
+
 * Identité (Nom, Prénom, Date de naissance, Sexe)
 * Pathologie (Liste de choix limités aux grandes familles)
 * Origine de l’alerte, 
 * Poste de secours de prise en charge initiale
 
-Gestion de statistiques :
+## Gestion de statistiques :
 * Exploitées en cours de DPS  ou à postériori
 * Exploitée sous forme d’indicateurs graphiques et tabulaire
 * Exploitée en mode heure par heure et en cumulé depuis le début du dispositif
-Eléments de calcul :
+
+### Eléments de calcul :
 * Répartition des victimes par Age
 * Répartition des victimes par sexe
 * Répartition des victimes par pathologie
