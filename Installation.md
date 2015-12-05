@@ -1,10 +1,10 @@
-# Base de donnée
+## Isntallation de la Base de donnée
 
 N'importe quelle base de donnée de type couchdb peut-être utiliser.
 
 Pour plus de simplicité, on peut utiliser [pouchdb-server](https://github.com/pouchdb/pouchdb-server) qui s'installe facilement avec npm.
 
-## 1) Installation avec pouchdb-server
+### 1) Installation avec pouchdb-server
 
 ```
 npm install -g pouchdb-server
@@ -18,7 +18,7 @@ Il faut penser à désactiver le party mode en créant l'utilisateur admin.
 
 Autre méthode avec docker
 
-## 2) Installation avec docker
+### 2) Installation avec docker
 
 ```
 docker pull frodenas/couchdb
