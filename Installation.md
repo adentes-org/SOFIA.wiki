@@ -1,4 +1,4 @@
-## Isntallation de la Base de donnée
+## Installation de la Base de donnée
 
 N'importe quelle base de donnée de type couchdb peut-être utiliser.
 
