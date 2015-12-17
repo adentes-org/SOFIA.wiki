@@ -21,13 +21,13 @@ Autre méthode avec docker
 ### 2) Installation avec docker
 
 ```
-docker pull frodenas/couchdb
 docker run -d \
     --name couchdb \
     -p 5984:5984 \
     -e COUCHDB_USERNAME=admin \
     -e COUCHDB_PASSWORD=admin_password \
-    frodenas/couchdb
+    -e COUCHDB_DBNAME=sophia-fiches \
+    adentes/sophia-couchdb
 ``` 
 
 Le serveur est disponible aussi à l'adresse http://VOTRE_IP:5984
