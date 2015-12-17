@@ -30,4 +30,4 @@ docker run -d \
     adentes/sophia-couchdb
 ``` 
 
-Le serveur est disponible aussi à l'adresse http://VOTRE_IP:5984
+Le serveur est disponible aussi à l'adresse http://VOTRE_IP:5984 (http://VOTRE_IP:5984/_utils/session.html pour l'authentification)
