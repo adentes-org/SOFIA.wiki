@@ -11,7 +11,7 @@ Concepts IHM, Concepts de déploiement local, synchro distante
 
 ***
 
-**Version :** 1
+**Version :** 1    -- PASSED --
 
 **Due date :** Janvier 2016
 
