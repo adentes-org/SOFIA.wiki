@@ -1,7 +1,12 @@
 **Version :** 0
-**Due date :** Décembre 2015	
-**Périmètre :** Lot 1 :
+
+**Due date :** Décembre 2015
+
+**Périmètre :** 
+
+Lot 1 :
 Concepts IHM, Concepts de déploiement local, synchro distante
+
 **Modalités de test :** Test sur table hors contexte opérationnel
 
 ***
