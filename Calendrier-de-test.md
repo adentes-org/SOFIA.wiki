@@ -83,10 +83,12 @@ Fonctionnement nominal cadence soutenue, mono poste de secours, saisie sur site 
 + 1 au 3 Juillet 2016.
 + Fonctionnement nominal cadence soutenue, multi poste de secours, saisie sur site par terminaux mobiles.
 
+
 2. Fonctionnement opérationnel. 
 + DPS Brest 2016
 + 13 au 19 Juillet 2016.
 + Fonctionnement nominal cadence soutenue, multi poste de secours, saisie sur site par terminaux mobiles.
+
 
 3. Fonctionnement opérationnel. 
 * DPS Fête du bruit 2016, 
