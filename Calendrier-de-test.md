@@ -75,9 +75,19 @@ Fonctionnement en cadence soutenue à l’échelon départemental, saisie sur si
 Lot 1 et 2 :
 Correctifs V3.
 Fonctionnement nominal cadence soutenue, mono poste de secours, saisie sur site par terminaux mobiles.
+
 **Modalités de test :**
-- Fonctionnement opérationnel. DPS Astropolis 2016, 1 au 3 Juillet 2016.
-		Fonctionnement nominal cadence soutenue, multi poste de secours, saisie sur site par terminaux mobiles.
-- Fonctionnement opérationnel. DPS Brest 2016, 13 au 19 Juillet 2016.
-		Fonctionnement nominal cadence soutenue, multi poste de secours, saisie sur site par terminaux mobiles.
-- Fonctionnement opérationnel. DPS Fête du bruit 2016, 3 jours en Août 2016.
+- Fonctionnement opérationnel.
+-- DPS Astropolis 2016
+-- 1 au 3 Juillet 2016.
+-- Fonctionnement nominal cadence soutenue, multi poste de secours, saisie sur site par terminaux mobiles.
+
+- Fonctionnement opérationnel. 
+-- DPS Brest 2016
+-- 13 au 19 Juillet 2016.
+-- Fonctionnement nominal cadence soutenue, multi poste de secours, saisie sur site par terminaux mobiles.
+
+- Fonctionnement opérationnel. 
+-- DPS Fête du bruit 2016, 
+-- 3 jours en Août 2016.
+-- Fonctionnement nominal cadence soutenue, multi poste de secours.
