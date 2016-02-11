@@ -31,7 +31,9 @@ Ergonomie IHM avec les équipiers et le PC, fonctionnement en cadence souple, mo
 **Périmètre :** 
 
 Lot 1 (et 2 si possible) :
-Correctifs V1.
+Correctifs V1.          
+Ergonomie IHM avec les équipiers et le PC        
+version proof of concept des dashboards
 Fonctionnement en cadence soutenue, deux postes de secours
 
 **Modalités de test :** Test opérationnel : DPS Panoramas Morlaix : 25-26-27 Mars 2016
