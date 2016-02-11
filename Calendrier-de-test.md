@@ -91,7 +91,7 @@ Fonctionnement nominal cadence soutenue, mono poste de secours, saisie sur site 
 
 
 + **Fonctionnement opérationnel.**
-> DPS Fête du bruit 2016, 
-> 3 jours en Août 2016.
-> Fonctionnement nominal cadence soutenue, multi poste de secours.
+> DPS Fête du bruit 2016,       
+> 3 jours en Août 2016.          
+> Fonctionnement nominal cadence soutenue, multi poste de secours.        
 
